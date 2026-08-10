@@ -138,7 +138,7 @@
                     tr
                       td.ajuste-border-tabla.texto-left.text-weight-bold CTR alto
                       td.ajuste-border-tabla.texto-left Alto interés del usuario
-                      td.ajuste-border-tabla.texto-left Contenido atractiv
+                      td.ajuste-border-tabla.texto-left Contenido atractivo
                       td.texto-left Mantener la estrategia
                     tr.ajuste-color-tabla
                       td.ajuste-border-tabla.texto-left.text-weight-bold Baja conversión
