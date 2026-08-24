@@ -192,7 +192,7 @@
       .bg___carrusel
         .px-5
           p.mb-5 Los indicadores de rendimiento proporcionan información clave para comprender el comportamiento de las campañas y orientar los procesos de optimización: 
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8

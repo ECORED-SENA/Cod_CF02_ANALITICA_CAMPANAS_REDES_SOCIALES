@@ -186,7 +186,7 @@
       .bg___carrusel
         .px-5
           p.mb-5 El análisis de audiencias se apoya en diferentes tipos de información que contribuyen a comprender el comportamiento de los usuarios y respaldar la toma de decisiones.
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -257,8 +257,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t5/img23.png", alt="" ).m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Mayor interacción en horarios específicos").ajuste-cajaAcordion.ajuste-vineta
               p #[b Posible interpretación:] las audiencias presentan mayor actividad digital en determinados momentos del día.
               p.mb-3 Esta información permite identificar franjas horarias favorables para la publicación de contenidos y campañas.

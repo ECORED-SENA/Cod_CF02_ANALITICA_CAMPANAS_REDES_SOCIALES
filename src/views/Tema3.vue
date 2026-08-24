@@ -30,8 +30,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img4.png", alt="" ).m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Muchos clics y pocas compras").ajuste-cajaAcordion.ajuste-vineta
               p.mb-0 #[b Posible interpretación:] el contenido genera interés, pero no concreta resultados.
               p.mb-3 #[b Acción recomendada:] optimizar la experiencia de compra.
@@ -68,7 +68,7 @@
       .bg___carrusel
         .px-5
           p.mb-5 Para realizar una evaluación integral, es importante considerar diferentes elementos asociados al comportamiento de los usuarios dentro de la campaña.
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8

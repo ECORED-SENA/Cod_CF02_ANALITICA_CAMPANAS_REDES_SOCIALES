@@ -278,7 +278,7 @@
                 h4 #[i Insights], análisis estratégico y toma de decisiones en #[i marketing] digital
                 p.mb-0 Se invita a leer el documento #[i Insights], análisis estratégico y toma de decisiones en #[i marketing] digital, donde se aborda la importancia de los #[i insights] digitales, el análisis estratégico y la toma de decisiones basada en datos dentro de las estrategias de #[i marketing] digital.
               .col-xl-2
-                a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_Insights_instruccional.pdf')" target="_blank" type="application/pdf")
+                a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_Insights_instruccional.pdf')" target="_blank" type="application/pdf")
                   span Descargar
                   i.fas.fa-file-download
 
